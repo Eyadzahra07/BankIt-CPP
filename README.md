@@ -54,4 +54,4 @@ I worked on the **`Transaction`** class: fee and total amount calculation, the `
 
 ## Team
 
-Team of 5 students: Team member 1, Team member 2, Team member 3, Team member 4, Team member 5.
+Team of 5 students: Mohamed Hashim, Yahia Shaalan , Eyad Zahra, Hassan Omar, Anas Mostafa.
